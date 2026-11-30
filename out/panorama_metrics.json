@@ -1,0 +1,74 @@
+{
+  "normal": {
+    "shape": [
+      1342,
+      1286,
+      3
+    ],
+    "pairs": [
+      {
+        "pair": [
+          1,
+          0
+        ],
+        "matches": 320,
+        "inlier_ratio": 0.946875,
+        "reprojection_px": 0.40049524714609214
+      },
+      {
+        "pair": [
+          2,
+          1
+        ],
+        "matches": 350,
+        "inlier_ratio": 0.9542857142857143,
+        "reprojection_px": 0.34154251341388514
+      },
+      {
+        "pair": [
+          3,
+          2
+        ],
+        "matches": 416,
+        "inlier_ratio": 0.9807692307692307,
+        "reprojection_px": 0.3572019689033295
+      }
+    ]
+  },
+  "parallax": {
+    "shape": [
+      1298,
+      1526,
+      3
+    ],
+    "pairs": [
+      {
+        "pair": [
+          1,
+          0
+        ],
+        "matches": 155,
+        "inlier_ratio": 0.5225806451612903,
+        "reprojection_px": 1.3849870787793142
+      },
+      {
+        "pair": [
+          2,
+          1
+        ],
+        "matches": 96,
+        "inlier_ratio": 0.34375,
+        "reprojection_px": 0.8425764664554444
+      },
+      {
+        "pair": [
+          3,
+          2
+        ],
+        "matches": 72,
+        "inlier_ratio": 0.2916666666666667,
+        "reprojection_px": 0.5397144273408845
+      }
+    ]
+  }
+}

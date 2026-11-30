@@ -1,0 +1,15 @@
+{
+  "frames": 860,
+  "tracked": 556,
+  "tracked_fraction": 0.6465116279069767,
+  "fps": 29.574840455044637,
+  "input_fps": 30.035961661074055,
+  "output_size": [
+    320,
+    569
+  ],
+  "stationary_window_s": 5,
+  "static_rms_displacement_raw_px": 0.9335398240933583,
+  "static_rms_displacement_smoothed_px": 0.3445146419403538,
+  "static_displacement_pairs": 149
+}
